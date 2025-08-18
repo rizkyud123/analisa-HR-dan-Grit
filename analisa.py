@@ -8,8 +8,8 @@ st.set_page_config(page_title="Dashboard Analisis HR & Grit", layout="wide")
 st.title("📊 Dashboard Analisis HR & Grit")
 
 # === 2. Load Data Analisis (hasil analisis) ===
-hr_file = "C:/Users/USER/Downloads/talentyca/dashboard/Hasil Analisis HR.xlsx"
-grit_file = "C:/Users/USER/Downloads/talentyca/dashboard/Hasil Grit Analisis.xlsx"
+hr_file = "Hasil Analisis HR.xlsx"
+grit_file = "Hasil Grit Analisis.xlsx"
 
 def load_excel(file_path):
     try:
@@ -22,8 +22,8 @@ hr_data = load_excel(hr_file)
 grit_data = load_excel(grit_file)
 
 # === 3. Load Dataset Mentah ===
-hr_dataset_file = os.path.join("C:/Users/USER/Downloads/talentyca/dashboard/Studi Kasus Data HR (1).xlsx")
-grit_dataset_file = os.path.join("C:/Users/USER/Downloads/talentyca/dashboard/Grit - Studi Kasus (1).xlsx")
+hr_dataset_file = os.path.join(Studi Kasus Data HR (1).xlsx")
+grit_dataset_file = os.path.join("Grit - Studi Kasus (1).xlsx")
 
 hr_dataset = load_excel(hr_dataset_file)
 grit_dataset = load_excel(grit_dataset_file)
@@ -147,3 +147,4 @@ elif menu == "Kesimpulan":
     - Terapkan kebijakan retensi karyawan untuk jabatan dengan turnover tinggi.  
     - Gunakan dashboard ini sebagai alat monitoring berkelanjutan.  
     """)
+
