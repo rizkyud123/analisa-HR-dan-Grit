@@ -22,7 +22,7 @@ hr_data = load_excel(hr_file)
 grit_data = load_excel(grit_file)
 
 # === 3. Load Dataset Mentah ===
-hr_dataset_file = os.path.join(Studi Kasus Data HR (1).xlsx")
+hr_dataset_file = os.path.join("Studi Kasus Data HR (1).xlsx")
 grit_dataset_file = os.path.join("Grit - Studi Kasus (1).xlsx")
 
 hr_dataset = load_excel(hr_dataset_file)
@@ -147,4 +147,5 @@ elif menu == "Kesimpulan":
     - Terapkan kebijakan retensi karyawan untuk jabatan dengan turnover tinggi.  
     - Gunakan dashboard ini sebagai alat monitoring berkelanjutan.  
     """)
+
 
