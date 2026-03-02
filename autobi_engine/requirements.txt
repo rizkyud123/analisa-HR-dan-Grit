@@ -1,0 +1,42 @@
+# ========================
+# AutoBI Engine Dependencies
+# ========================
+
+# Web Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.18
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+alembic==1.14.0
+
+# Data Processing
+pandas==2.2.3
+numpy==2.1.3
+openpyxl==3.1.5
+
+# AI / ML
+sentence-transformers==3.3.1
+scikit-learn==1.6.0
+joblib==1.4.2
+
+# Validation & Serialization
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# HTTP Client (Power BI integration)
+httpx==0.28.1
+
+# Utilities
+python-dotenv==1.0.1
+uuid6==2024.7.10
+
+# Scheduling (self-learning retrain)
+apscheduler==3.10.4
